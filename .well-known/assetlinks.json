@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.arsylanbaimurat.vrlab",
+    "sha256_cert_fingerprints": ["FB:6D:BA:D9:20:0C:49:09:C0:ED:21:E7:67:EB:DD:2F:83:18:67:E4:E5:7F:53:BB:7B:C7:AD:A4:1E:59:E1:02"]
+  }
+}]
